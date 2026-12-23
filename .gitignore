@@ -1,0 +1,26 @@
+# Machine-specific instructions, local state and installation artifacts
+.DS_Store
+.idea/
+.vscode/
+__pycache__/
+*.pyc
+.venv/
+.env
+.env.*
+.npmrc
+.netrc
+credentials.json
+secrets.json
+id_rsa
+id_ed25519
+*.local.*
+*.bak
+*.log
+*.pem
+*.key
+*.p12
+*.pfx
+config.toml
+AGENTS.override.md
+backups/
+test-results/

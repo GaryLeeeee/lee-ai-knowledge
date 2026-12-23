@@ -1,0 +1,4 @@
+interface:
+  display_name: "Git 提交与版本管理"
+  short_description: "查看变更范围、拟定单行提交说明，按授权处理提交、分支和标签"
+  default_prompt: "用 $git-workflow 按当前变更给出一行提交描述，不执行提交。"

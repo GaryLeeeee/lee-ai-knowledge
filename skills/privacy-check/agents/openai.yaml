@@ -1,0 +1,4 @@
+interface:
+  display_name: "提交前隐私检查"
+  short_description: "在本机核对待提交内容、忽略规则和 Git 身份，脱敏报告风险"
+  default_prompt: "用 $privacy-check 核对当前待提交文件和提交身份，给出脱敏结论。"

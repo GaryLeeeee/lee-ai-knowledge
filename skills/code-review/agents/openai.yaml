@@ -1,0 +1,4 @@
+interface:
+  display_name: "代码审查"
+  short_description: "按实际改动检查正确性、兼容性和测试覆盖，优先报告可复现的问题"
+  default_prompt: "用 $code-review 审查当前改动，列出能复现的风险和验证缺口。"
